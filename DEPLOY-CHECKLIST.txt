@@ -1,0 +1,13 @@
+DEPLOY CHECKLIST — TECH SAMPRATHI 2K27
+
+[ ] Create Supabase project
+[ ] Run supabase/schema.sql in SQL Editor
+[ ] Create admin user in Supabase Authentication
+[ ] Add that user's UUID to public.site_admins
+[ ] Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in Vercel
+[ ] Deploy Vite project; build command: npm run build; output: dist
+[ ] Test registration and private proof upload
+[ ] Test admin login, details, search, filters, verify/reject, delete, CSV export
+[ ] Confirm event dates/venue and single-member eligibility with organizers
+[ ] Generate registration QR from the final live deployment URL only
+[ ] Scan QR on a mobile phone and verify it opens the live website
